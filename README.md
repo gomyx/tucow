@@ -103,3 +103,10 @@ Output is ordered and reproducible. Ambiguity is reported, never guessed. Findin
 ## History
 
 - v0.1.0: initial tagged release.
+
+## Docs files
+
+- https://raw.githubusercontent.com/gomyx/tucow/main/docs/visez.md
+- https://raw.githubusercontent.com/fehoz/cojoz/main/docs/musid.md
+- https://raw.githubusercontent.com/fehoz/pahow/main/docs/zadiz.md
+- https://raw.githubusercontent.com/fehoz/vajaw/main/docs/nuvob.md
